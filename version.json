@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "3.1",
-  "apkUrl": "https://github.com/naveedprinxeawan3-ctrl/smithvpn-updates/releases/download/v3.1/SmithVPN-Customer.apk",
-  "notes": "Latest SmithVPN update."
+  "versionCode": 24,
+  "versionName": "3.3",
+  "apkUrl": "https://github.com/naveedprinxeawan3-ctrl/smithvpn-updates/releases/download/v3.3/SmithVPN-Customer.apk",
+  "notes": "Scroll fix, UAE/Pakistan server sources added (10 auto-updating sources), and custom plan codes with exact days and price."
 }
